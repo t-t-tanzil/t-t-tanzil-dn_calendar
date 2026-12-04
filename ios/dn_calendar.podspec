@@ -11,7 +11,7 @@ Pod::Spec.new do |s|
   s.description      = <<-DESC
 Add events to the system calendar from DartNative apps.
                        DESC
-  s.homepage         = 'https://github.com/t-t-tanzil/dn_calendar'
+  s.homepage         = 'https://github.com/t-t-tanzil/t-t-tanzil-dn_calendar'
   s.license          = { :type => 'MIT', :file => '../LICENSE' }
   s.author           = { 'Taqi Tahmid' => 'https://github.com/t-t-tanzil' }
   s.source           = { :path => '.' }

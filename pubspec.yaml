@@ -1,8 +1,8 @@
 name: dn_calendar
 description: "Add events to the system calendar from DartNative apps, through the platform's own editor: EventKitUI on iOS, the calendar app on Android."
 version: 0.1.0
-homepage: https://github.com/t-t-tanzil/dn_calendar
-repository: https://github.com/t-t-tanzil/dn_calendar
+homepage: https://github.com/t-t-tanzil/t-t-tanzil-dn_calendar
+repository: https://github.com/t-t-tanzil/t-t-tanzil-dn_calendar
 
 environment:
   sdk: ^3.12.2

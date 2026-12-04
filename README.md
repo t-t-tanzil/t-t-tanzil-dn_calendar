@@ -39,7 +39,7 @@ side by side.
 dependencies:
   dn_calendar:
     git:
-      url: https://github.com/t-t-tanzil/dn_calendar
+      url: https://github.com/t-t-tanzil/t-t-tanzil-dn_calendar
 ```
 
 ```bash

@@ -60,7 +60,7 @@ class _DemoScreenState extends State<DemoScreen> {
           end: start.add(const Duration(hours: 1)),
           notes: 'Created by the dn_calendar example',
           location: 'Dhaka',
-          url: Uri.parse('https://github.com/t-t-tanzil/dn_calendar'),
+          url: Uri.parse('https://github.com/t-t-tanzil/t-t-tanzil-dn_calendar'),
           alerts: const [Duration(minutes: 15)],
         );
       },
