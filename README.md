@@ -5,8 +5,12 @@ apps, through the platform's own "new event" editor: EventKitUI on iOS, the
 calendar app's insert screen on Android. The user sees the event filled in,
 picks the calendar and saves it.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/t-t-tanzil/t-t-tanzil-dn_calendar/main/doc/demo_ios.gif" width="300" alt="The example app on iOS: a timed event is saved, then a monthly all-day event is opened and canceled">
+</p>
+
 > Status: 0.1.0. Built against DartNative 1.10.1. Dart side unit-tested;
-> Android side compiled; both platforms are being tested on devices (see
+> iOS tested on a real iPhone; Android compiled, device testing to come (see
 > [Tested on](#tested-on)).
 
 ## Why you'll like it
@@ -131,7 +135,9 @@ can see calendar apps on Android 11 and later.
 
 | Device | OS | Calendar app | Result |
 |---|---|---|---|
-| _to fill in_ | | | |
+| iPhone 14 Pro | iOS 27.2.1 | Apple Calendar | All example scenarios pass; `eventId` is null after a save (iOS 17+) |
+| iPhone 17 Pro simulator | iOS 26.2 | Apple Calendar | All example scenarios pass, also in a UTC-5 time zone |
+| Android 16 emulator | Android 16 | — | Builds and runs; not yet tested with a signed-in calendar app |
 
 ## How it works
 
