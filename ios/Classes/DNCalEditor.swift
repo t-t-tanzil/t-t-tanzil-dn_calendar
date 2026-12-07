@@ -89,7 +89,7 @@ final class DNCalEditor: NSObject, EKEventEditViewDelegate, UIAdaptivePresentati
                             self.finish(token: token, status: "unavailable", eventId: nil)
                         }
                     } else {
-                        dnCalLog("calendar access denied \(error.map { "($0)" } ?? "")")
+                        dnCalLog("calendar access denied \(error.map { "(\($0))" } ?? "")")
                         self.finish(token: token, status: "unavailable", eventId: nil)
                     }
                 }
