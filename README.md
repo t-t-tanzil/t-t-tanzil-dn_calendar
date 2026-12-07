@@ -70,7 +70,7 @@ final result = await DnCalendar.addEvent(CalendarEvent(
 ));
 
 switch (result.status) {
-  case AddEventStatus.saved:    print('Saved: ${result.eventId}');
+  case AddEventStatus.saved:    print('Saved'); // eventId: null on iOS 17+
   case AddEventStatus.launched: print('Calendar app opened');
   case AddEventStatus.canceled: break;
   case AddEventStatus.unavailable: print('No calendar on this phone');
@@ -86,7 +86,7 @@ or a negative alert. It never throws for what the user does in the editor.
 | | iOS | Android |
 |---|---|---|
 | Editor | `EKEventEditViewController`, presented over your screen | The calendar app's new-event screen (`ACTION_INSERT`) |
-| Result | `saved` + `eventId`, or `canceled` (Cancel or swipe down) | `launched`: Android does not report whether the user saved |
+| Result | `saved` or `canceled` (Cancel or swipe down). `eventId` is null on iOS 17+: the editor runs without calendar access, so iOS does not return the new event's id | `launched`: Android does not report whether the user saved |
 | Permission | None on iOS 17+. iOS 15–16: asks for calendar access first | None |
 | `alerts` | Set on the event | Ignored: the insert screen takes no reminders |
 | `url` | The event's URL field | Appended to the notes |
